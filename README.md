@@ -41,6 +41,6 @@
 [__week13__](./Week13/) __Optimal Transport and Bridge Matching__
 - Neural Optimal Transport and Bridge Matching  
 
-[__Final Project__](Final_Project.md)
+[__Final Project Description__](Final_Project.md) [__Student's Projects__](projects.md)
 
 [__GPU guide__](Jetstream2_GPU_Guide.md)
